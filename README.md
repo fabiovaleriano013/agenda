@@ -1,36 +1,18 @@
-# Event Calendar in Django
+# 📅 Agenda — estudo de Django
 
-https://www.youtube.com/watch?v=HvnPeeLEVq0&t=0s
+> **Repositório de estudo, incompleto.** Baseado no projeto open source
+> [sajib1066/event-calendar](https://github.com/sajib1066/event-calendar) (licença GPL-3.0),
+> onde foi iniciado um módulo de **lista de contatos** (`contact_list/`).
+>
+> Esta cópia não inclui o pacote de configuração `eventcalendar/` nem a pasta `static/` do projeto original,
+> por isso não executa sozinha. Para rodar o calendário, use o
+> [repositório original](https://github.com/sajib1066/event-calendar).
 
-# Demo
-![image](https://user-images.githubusercontent.com/39632170/123464377-88ec3600-d60e-11eb-8df6-88a138d23126.png)
+## Conteúdo
 
+- `calendarapp/` e `accounts/` — apps do projeto original (calendário de eventos e autenticação)
+- `contact_list/` — módulo de contatos iniciado neste estudo (model `Contact` com nome, e-mail, telefone, endereço, categoria e foto)
 
-## How To Setup
-```
-git clone https://github.com/sajib1066/event-calendar.git
-```
-```
-cd event-calendar
-```
-```
-python3 -m venv venv
-```
-```
-source venv/bin/activate
-```
-```
-pip install -r requirements.txt
-```
-```
-python manage.py makemigrations
-```
-```
-python manage.py migrate
-```
-```
-python manage.py createsuperuser
-```
-```
-python manage.py runserver
-```
+## 📄 Licença
+
+GPL-3.0 — veja [LICENSE](LICENSE). Projeto original de [sajib1066](https://github.com/sajib1066).
